@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "purpose": "Informational inventory; this file does not install or enforce dependencies.",
+  "external_skills": {
+    "blender-core": {
+      "repository": "https://github.com/EL4CTEO/blender-skills",
+      "revision": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "path": "skills/blender-core",
+      "license": "MIT"
+    },
+    "blender-asset-qa": {
+      "repository": "https://github.com/EL4CTEO/blender-skills",
+      "revision": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "path": "skills/blender-asset-qa",
+      "license": "MIT"
+    },
+    "blender-retopology-uv": {
+      "repository": "https://github.com/EL4CTEO/blender-skills",
+      "revision": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "path": "skills/blender-retopology-uv",
+      "license": "MIT"
+    },
+    "blender-texture-baking": {
+      "repository": "https://github.com/EL4CTEO/blender-skills",
+      "revision": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "path": "skills/blender-texture-baking",
+      "license": "MIT"
+    }
+  },
+  "personal_skills": {
+    "blender-image-to-game-asset": {
+      "recommended_when_available": ["blender-core", "blender-asset-qa"],
+      "conditional": [
+        {
+          "when": "UV preparation or texture baking is in scope",
+          "skills": ["blender-retopology-uv", "blender-texture-baking"]
+        }
+      ],
+      "tools": [
+        {"name": "Blender", "when": "performing Blender asset work"},
+        {"name": "orthodiff", "when": "optional calibrated comparison when available"},
+        {"name": "target renderer", "when": "engine validation is in scope"}
+      ]
+    },
+    "concept-art-asset-assembly": {
+      "recommended_when_available": ["blender-core", "blender-asset-qa"],
+      "conditional": [
+        {
+          "when": "adapting an existing image-to-3D mesh",
+          "skills": ["blender-image-to-game-asset"]
+        }
+      ],
+      "tools": [
+        {"name": "Blender", "when": "Blender is chosen as the authoring tool"},
+        {"name": "target renderer", "when": "engine integration is in scope"}
+      ]
+    }
+  }
+}
