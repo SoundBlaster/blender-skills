@@ -1,0 +1,4 @@
+interface:
+  display_name: Concept Art Asset Assembly
+  short_description: Decompose visual references and reuse 3D assets
+  default_prompt: Decompose the reference, find reusable project assets, and assemble an editable 3D candidate with visual and geometry checks.
