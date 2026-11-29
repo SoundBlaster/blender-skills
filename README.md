@@ -9,6 +9,19 @@ meshes into game assets:
 Each skill includes its own references. The Zeusus examples describe specific
 experiments, not universal requirements.
 
+## Example: olive oil stall
+
+This example shows a sprite reference and a Blender render of a reconstructed
+market stall. It illustrates the [concept-art asset assembly](skills/concept-art-asset-assembly/SKILL.md)
+workflow: preserve the recognizable layout while making editable 3D parts.
+
+| Original *Zeus* sprite reference | Blender render of the stocked stall |
+| --- | --- |
+| ![Screenshot of the original olive oil stall sprite](examples/olive-oil-stall/original-reference.jpg) | ![Blender render of the reconstructed olive oil stall](examples/olive-oil-stall/blender-render.jpg) |
+
+See the [example notes](examples/olive-oil-stall/README.md) for what the images
+show and the reference image's provenance.
+
 ## Companion skills and tools
 
 These workflows recommend the following companion skills **when available**:
