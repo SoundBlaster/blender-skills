@@ -30,7 +30,7 @@ These workflows recommend the following companion skills **when available**:
 | Both | `blender-core` | Operating Blender or `bpy`. |
 | Both | `blender-asset-qa` | Checking a created or edited Blender asset. |
 | `blender-image-to-game-asset` | `blender-retopology-uv`, `blender-texture-baking` | UV preparation or texture/bake work is requested. |
-| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing mesh or building a gameplay LOD. This skill is included here. |
+| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing mesh, reconstructing dimension-driven parts, or building a gameplay LOD. |
 
 The four external skills come from [EL4CTEO/blender-skills at
 `1a1cc6c`](https://github.com/EL4CTEO/blender-skills/tree/1a1cc6c49312f9f370aae86f52b7b907f29c94f6/skills),
@@ -40,9 +40,10 @@ the personal skills, and Codex does not automatically install or enforce the
 companions listed here. If one is unavailable, perform the relevant checks with
 available tools and report what was used.
 
-Blender is needed for Blender work; the concept-art workflow can use another
-authoring tool when appropriate. `orthodiff` is optional for calibrated
-comparison, and a target renderer is needed when engine validation is in scope.
+The Forma CLI is required for [parametric hard-surface reconstruction](skills/blender-image-to-game-asset/references/forma-parametric.md).
+Blender handles mesh editing, baking and final asset assembly. `orthodiff` is
+optional for calibrated comparison, and a target renderer is needed when engine
+validation is in scope.
 See [dependency details](DEPENDENCIES.md) and the informational
 [inventory](dependencies.json) for conditions and provenance. The Zeusus
 checkout has project-scoped versions of the external skills; its `blender-core`

@@ -27,6 +27,14 @@
       "license": "MIT"
     }
   },
+  "external_tools": {
+    "forma": {
+      "repository": "https://github.com/wrong-nebula/forma",
+      "revision": "cd97701f0ec5589fc2e38bb479f9857ef367ccfc",
+      "tested_cli_version": "0.4.0",
+      "license": "MIT"
+    }
+  },
   "personal_skills": {
     "blender-image-to-game-asset": {
       "recommended_when_available": ["blender-core", "blender-asset-qa"],
@@ -37,6 +45,7 @@
         }
       ],
       "tools": [
+        {"name": "forma", "required": true, "when": "using the parametric hard-surface reconstruction workflow"},
         {"name": "Blender", "when": "performing Blender asset work"},
         {"name": "orthodiff", "when": "optional calibrated comparison when available"},
         {"name": "target renderer", "when": "engine validation is in scope"}
@@ -46,7 +55,7 @@
       "recommended_when_available": ["blender-core", "blender-asset-qa"],
       "conditional": [
         {
-          "when": "adapting an existing mesh or building a gameplay LOD",
+          "when": "adapting an existing mesh, reconstructing dimension-driven parts, or building a gameplay LOD",
           "skills": ["blender-image-to-game-asset"]
         }
       ],

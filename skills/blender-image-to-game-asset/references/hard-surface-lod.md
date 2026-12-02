@@ -19,6 +19,8 @@ Use this workflow for a lower-cost gameplay mesh of an approved building or prop
 
 Remove an underside or other hidden surface after checking allowed camera angles, movement and reuse. Keep shared placement, orientation and pivot across levels. Where visual LODs can vary independently, use stable selection and collision.
 
+For geometry that needs repeatable dimensional edits, use [parametric reconstruction with Forma](forma-parametric.md) before the Blender bake. Keep the approved bake source and the procedural geometry source separately.
+
 ## Transfer and verify the surface
 
 1. Prepare uniquely laid-out UVs with padding for projected areas. Split UVs at hard edges and triangulate the low mesh before a tangent-space normal bake. Reuse trim UVs for surfaces outside the projection where appropriate.
