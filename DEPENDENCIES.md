@@ -11,7 +11,7 @@ using the tools available; do not claim that the missing skill was used.
 | Both | `blender-core` | Operating Blender or `bpy`. |
 | Both | `blender-asset-qa` | Creating or editing a Blender asset and checking its geometry and materials. |
 | `blender-image-to-game-asset` | `blender-retopology-uv`, `blender-texture-baking` | UV preparation or texture/bake work is in scope. |
-| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing image-to-3D mesh. This companion is in this repository. |
+| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing mesh or building a gameplay LOD. This companion is in this repository. |
 
 The four external companions come from [EL4CTEO/blender-skills at
 `1a1cc6c`](https://github.com/EL4CTEO/blender-skills/tree/1a1cc6c49312f9f370aae86f52b7b907f29c94f6/skills),
