@@ -1,7 +1,6 @@
 # Personal Blender skills
 
-Personal skills for concept-driven asset creation and converting image-to-3D
-meshes into game assets:
+Personal skills for concept-driven modeling and turning detailed meshes into game assets and LODs:
 
 - [`blender-image-to-game-asset`](skills/blender-image-to-game-asset/SKILL.md)
 - [`concept-art-asset-assembly`](skills/concept-art-asset-assembly/SKILL.md)
@@ -31,7 +30,7 @@ These workflows recommend the following companion skills **when available**:
 | Both | `blender-core` | Operating Blender or `bpy`. |
 | Both | `blender-asset-qa` | Checking a created or edited Blender asset. |
 | `blender-image-to-game-asset` | `blender-retopology-uv`, `blender-texture-baking` | UV preparation or texture/bake work is requested. |
-| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing image-to-3D mesh. This skill is included here. |
+| `concept-art-asset-assembly` | `blender-image-to-game-asset` | Adapting an existing mesh or building a gameplay LOD. This skill is included here. |
 
 The four external skills come from [EL4CTEO/blender-skills at
 `1a1cc6c`](https://github.com/EL4CTEO/blender-skills/tree/1a1cc6c49312f9f370aae86f52b7b907f29c94f6/skills),

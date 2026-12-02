@@ -1,11 +1,11 @@
 ---
 name: blender-image-to-game-asset
-description: Adapt an image-to-3D, AI-generated, or scanned mesh into a game-ready Blender asset, preserving an art reference through low-poly reconstruction, geometric comparison, optional baking, and export verification. Use for conversion or retopology workflows, not simply generating a new model.
+description: Turn an image-to-3D, scanned, or authored high-detail mesh into a game asset or gameplay LOD in Blender. Use for low-poly reconstruction, high-to-low baking, geometric comparison, and export verification.
 ---
 
-# Image-to-3D to game asset
+# High-detail mesh to game asset
 
-Treat the generated mesh as editable **source material**, not as the artistic ground truth or a finished game mesh. Preserve the original, distinguish resemblance to it from resemblance to the user's reference, and deliver only the stages requested. Show the result for artistic review; geometry metrics cannot approve style.
+Preserve the editable source and keep its authority clear. For a generated or scanned mesh, distinguish resemblance to that mesh from resemblance to the user's reference. An approved authored mesh can supply the highest-detail game variant and the bake source. Show the result for artistic review alongside the measured geometry.
 
 ## Establish the target
 
@@ -23,8 +23,9 @@ Treat the generated mesh as editable **source material**, not as the artistic gr
 
 ## LOD, when requested or relevant to delivery
 
+- For buildings and hard-surface props, use [hard-surface LOD and baking](references/hard-surface-lod.md) to budget by part, build the simpler mesh, and check the bake at game scale.
 - After the base game's geometry and visual style are accepted, decide whether LOD is needed using the target camera, screen size, instance count and profiling. A very small mesh may not justify another mesh LOD; texture memory, materials, draw calls, shadows and CPU costs also matter. Don't assume a fixed number of levels, triangle percentages or distance thresholds.
-- Retain the original AI-generated mesh as high-poly source. `LOD0` is the highest-detail **game** mesh, which need not be the generated mesh. Create progressively simpler variants from the approved game mesh, preserving the characteristic silhouette, roofline, curved walls, footprint, orientation, pivot and meaningful openings. Keep materials/UVs compatible or rebake and verify each level. A heavily damaged decimation result is not a valid LOD merely because it has fewer triangles.
+- Preserve the original source. `LOD0` is the highest-detail **game** mesh and may be an authored reconstruction. Create progressively simpler variants from the approved game mesh, preserving the characteristic silhouette, roofline, curved walls, footprint, orientation, pivot and meaningful openings. Keep materials/UVs compatible or rebake and verify each level.
 - Decide switching by projected screen size or game zoom. In an orthographic view, camera distance alone does not change projected size; changes to orthographic scale or viewport do. Check apparent transitions while zooming, including shadows, material/normal consistency, openings and offsets. Use hysteresis or supported transitions where needed to avoid visible flicker. Keep gameplay selection and collision independent of visual LOD when the engine architecture allows.
 - A fixed-view sprite or impostor can be a distant representation when the game allows it, but an arbitrary free camera needs appropriate multiple views, a different representation, or a 3D fallback. Don't treat a single camera-specific sprite as a complete free-camera 3D model.
 - Select LOD mechanisms per renderer and platform. Unreal offers traditional static-mesh LODs and, where supported, Nanite with its own virtualized geometry and fallback handling. Don't assume Nanite or an automatic LOD generator preserves artistic features or is faster for small meshes; check platform support and measure. For RealityKit, determine the appropriate native mechanism or app-managed mesh swapping from current APIs and test on the actual target rather than assuming Unreal-style automatic LOD. Preserve evidence of what was actually implemented and measured.

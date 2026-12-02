@@ -46,7 +46,7 @@
       "recommended_when_available": ["blender-core", "blender-asset-qa"],
       "conditional": [
         {
-          "when": "adapting an existing image-to-3D mesh",
+          "when": "adapting an existing mesh or building a gameplay LOD",
           "skills": ["blender-image-to-game-asset"]
         }
       ],
