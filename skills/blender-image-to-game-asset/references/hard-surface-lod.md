@@ -28,4 +28,6 @@ Remove an underside or other hidden surface after checking allowed camera angles
 
 ## Measured example
 
-An authored stone press went from **15,388** to **2,094** triangles. The rebuilt platform, four-step staircase, and workbench together used **146** triangles. The detailed version supplied the projected color and normals. The simplified version used two 1024 × 512 maps and kept the three material slots. The proof consisted of matched Blender views, geometric checks of the treads and drainage, and a checked USDZ reimport. Runtime switching and device performance were outside this pilot. Use these counts as observations from one asset.
+An authored stone press went from **15,388** to **2,094** triangles. The rebuilt platform, four-step staircase, and workbench together used **146** triangles. The detailed version supplied the projected color and normals. The simplified version used two 1024 × 512 maps and kept the three material slots. The authoring checks used matched Blender views, geometric checks of the treads and drainage, and a checked USDZ reimport. Use these counts as observations from one asset.
+
+In a later iPhone Air review, LOD1 was selected at launch for the entire session. The owner judged the visual difference negligible at the gameplay zoom shown. The in-game captures use slightly different camera angles, so this evidence supports a qualitative comparison. Automatic transitions and device performance remain unmeasured.
